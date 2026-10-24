@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "exceptions": [
+    {
+      "rule": "generic-api-key",
+      "path": "docs/src/modules/components/AppSearch.js",
+      "sha256": "aa31b30ce6e79a870e4d4e10fee6d38aeaf20e8e898dc448c27430854a2be379",
+      "kind": "secret",
+      "reason": "public upstream DocSearch browser identifier, not a user credential; proof: https://raw.githubusercontent.com/mui/material-ui/v4.7.1/docs/src/modules/components/AppSearch.js"
+    },
+    {
+      "kind": "payload",
+      "rule": "review-lifecycle-prebuild",
+      "path": "packages/material-ui-system/package.json",
+      "sha256": "6b47557bb256aaf030755e9fa0b220db118b255b5775d3f7990c4c9ee09abcbb",
+      "command": "rimraf build",
+      "reason": "Reviewed upstream Material UI package prebuild: remove only relative generated build/lib/icon directories; no download, credential access or network command."
+    },
+    {
+      "kind": "payload",
+      "rule": "review-lifecycle-prebuild",
+      "path": "packages/material-ui-styles/package.json",
+      "sha256": "02dfedfbffdf37a5469d6d44fecda815a4459b21677248d00623f2a418475ec0",
+      "command": "rimraf build",
+      "reason": "Reviewed upstream Material UI package prebuild: remove only relative generated build/lib/icon directories; no download, credential access or network command."
+    },
+    {
+      "kind": "payload",
+      "rule": "review-lifecycle-prebuild",
+      "path": "packages/material-ui-docs/package.json",
+      "sha256": "a67aa023c41562f17a4e8d91b058b57ee65079d0d024ef3935af3dc0afcec872",
+      "command": "rimraf build",
+      "reason": "Reviewed upstream Material UI package prebuild: remove only relative generated build/lib/icon directories; no download, credential access or network command."
+    },
+    {
+      "kind": "payload",
+      "rule": "review-lifecycle-prebuild",
+      "path": "packages/material-ui/package.json",
+      "sha256": "71836a193b8bf5e9122bf7e1de42cfdaa5d34841dbc177c97e734cb0c3eb69a6",
+      "command": "rimraf build",
+      "reason": "Reviewed upstream Material UI package prebuild: remove only relative generated build/lib/icon directories; no download, credential access or network command."
+    },
+    {
+      "kind": "payload",
+      "rule": "review-lifecycle-prebuild",
+      "path": "packages/material-ui-codemod/package.json",
+      "sha256": "bfe0429ff570f3cb3c3daa89a6da9f380f9ec6cbad54cae8ad1e0cb8e8f4ba91",
+      "command": "rimraf lib",
+      "reason": "Reviewed upstream Material UI package prebuild: remove only relative generated build/lib/icon directories; no download, credential access or network command."
+    },
+    {
+      "kind": "payload",
+      "rule": "review-lifecycle-prebuild",
+      "path": "packages/material-ui-icons/package.json",
+      "sha256": "a26af096a50dd2efdc78a99ff32852de0da661f1c79eea52bbad308befc2ff04",
+      "command": "rimraf material-design-icons && rimraf build",
+      "reason": "Reviewed upstream Material UI package prebuild: remove only relative generated build/lib/icon directories; no download, credential access or network command."
+    },
+    {
+      "kind": "payload",
+      "rule": "review-lifecycle-prebuild",
+      "path": "packages/material-ui-utils/package.json",
+      "sha256": "a97e2efbea47ae040837816fab1daa6c1e824869f5a329cc2ba5855f0f8d3086",
+      "command": "rimraf build",
+      "reason": "Reviewed upstream Material UI package prebuild: remove only relative generated build/lib/icon directories; no download, credential access or network command."
+    },
+    {
+      "kind": "payload",
+      "rule": "review-lifecycle-prebuild",
+      "path": "packages/material-ui-lab/package.json",
+      "sha256": "3793def82aca2ee9cce866176b320d878d991dccffe4225f13cc336be3820987",
+      "command": "rimraf build",
+      "reason": "Reviewed upstream Material UI package prebuild: remove only relative generated build/lib/icon directories; no download, credential access or network command."
+    }
+  ]
+}
